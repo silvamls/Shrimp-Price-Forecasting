@@ -2,11 +2,11 @@
 
 This repository contains the data, code, and outputs used in the study “Reconstructing Brazilian Farmed Shrimp Export Prices: A Comparative Time-Series Modelling Approach”, which compares classical econometric models and machine learning approaches for time series reconstruction under data gaps.
 
-#📌 Project Overview
+📌 Project Overview
 
 The Brazilian shrimp farming sector plays an important role in domestic seafood markets, yet its export price series present substantial discontinuities, limiting empirical analysis and decision-making. This project evaluates the ability of different forecasting models to reconstruct missing export price observations and generate robust out-of-sample predictions.
 
-#The study compares:
+The study compares:
 
 Classical time-series models: ARIMA and ARIMAX
 
